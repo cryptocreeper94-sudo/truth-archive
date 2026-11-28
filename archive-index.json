@@ -1,16 +1,64 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-11-28T10:55:41.124Z",
+  "generatedAt": "2026-11-28T22:55:15.907Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 208,
+    "claims": 211,
     "documented": 42,
-    "sources": 632,
-    "citedSources": 372,
+    "sources": 635,
+    "citedSources": 375,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0264",
+      "numId": 264,
+      "filename": "C-0264-star-forts-worldwide-evidence.md",
+      "title": "Star Forts Worldwide Evidence",
+      "domain": "Reset Evidence",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0724"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0263",
+      "numId": 263,
+      "filename": "C-0263-sealed-basement-windows-evidence.md",
+      "title": "Sealed Basement Windows Evidence",
+      "domain": "Reset Evidence",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0723"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0262",
+      "numId": 262,
+      "filename": "C-0262-buried-ground-floors-evidence.md",
+      "title": "Buried Ground Floors Evidence",
+      "domain": "Reset Evidence",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0722"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0261",
       "numId": 261,
@@ -3748,6 +3796,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0724",
+      "numId": 724,
+      "filename": "S-0724-global-star-forts-survey.md",
+      "title": "Survey of Global Star Forts",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "International Fortification Research Institute",
+      "dateOfObject": "2019",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0723",
+      "numId": 723,
+      "filename": "S-0723-sealed-windows-documentation.md",
+      "title": "Documentation of Sealed Windows in Historical Structures",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Preservation Society",
+      "dateOfObject": "2021",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0722",
+      "numId": 722,
+      "filename": "S-0722-buried-ground-floors-report.md",
+      "title": "Report on Buried Ground Floors",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "Historical Society of Urban Archaeology",
+      "dateOfObject": "2020",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0721",
       "numId": 721,
