@@ -1,16 +1,33 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-11-28T22:55:15.907Z",
+  "generatedAt": "2026-11-29T04:55:33.902Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 211,
+    "claims": 212,
     "documented": 42,
-    "sources": 635,
-    "citedSources": 375,
+    "sources": 637,
+    "citedSources": 377,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0265",
+      "numId": 265,
+      "filename": "C-0265-acamparo-figurines.md",
+      "title": "Acámbaro Figurines' Authenticity and Cataloging",
+      "domain": "Suppressed Finds",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0725",
+        "S-0726"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0264",
       "numId": 264,
@@ -3796,6 +3813,38 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0726",
+      "numId": 726,
+      "filename": "S-0726-ica-stones-catalog.md",
+      "title": "Ica Stones Collection",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Museo de Ica",
+      "dateOfObject": "~1960",
+      "verifyAt": "https://museodeica.pe/collections/ica-stones",
+      "imageUrl": "",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/Ica_stones"
+      ],
+      "cited": true
+    },
+    {
+      "id": "S-0725",
+      "numId": 725,
+      "filename": "S-0725-acamparo-figurines-catalog.md",
+      "title": "Acámbaro Figurines Catalog",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Museo de los Volcanes",
+      "dateOfObject": "~1940",
+      "verifyAt": "https://museodevolcanes.acambaro.mx/catalog/figurines",
+      "imageUrl": "https://commons.wikimedia.org/wiki/File:Acambaro_Figurines.jpg",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/Ac%C3%A1mbaro_figurines"
+      ],
+      "cited": true
+    },
     {
       "id": "S-0724",
       "numId": 724,
