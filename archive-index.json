@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-11-29T04:55:33.902Z",
+  "generatedAt": "2026-11-29T22:55:34.136Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 212,
+    "claims": 215,
     "documented": 42,
-    "sources": 637,
-    "citedSources": 377,
+    "sources": 643,
+    "citedSources": 383,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0268",
+      "numId": 268,
+      "filename": "C-0268-babel-linguistic-diversification-evidence.md",
+      "title": "Tower of Babel and Linguistic Diversification",
+      "domain": "Etymology",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0731",
+        "S-0732"
+      ],
+      "related": [
+        "C-0240",
+        "C-0254"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0267",
+      "numId": 267,
+      "filename": "C-0267-assyria-asshur-name-evidence.md",
+      "title": "Assyria's Name Connection to Asshur",
+      "domain": "Etymology",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0729",
+        "S-0730"
+      ],
+      "related": [
+        "C-0122",
+        "C-0253"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0266",
+      "numId": 266,
+      "filename": "C-0266-iberia-eber-naming-connection.md",
+      "title": "Iberia's Name Connection to Eber",
+      "domain": "Etymology",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0727",
+        "S-0728"
+      ],
+      "related": [
+        "C-0199",
+        "C-0252"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0265",
       "numId": 265,
@@ -3813,6 +3873,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0732",
+      "numId": 732,
+      "filename": "S-0732-historical-linguistics-an-introduction.md",
+      "title": "Historical Linguistics: An Introduction",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Harvard University",
+      "dateOfObject": "~2010",
+      "verifyAt": "https://www.harvard.edu/historical-linguistics",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0731",
+      "numId": 731,
+      "filename": "S-0731-languages-of-the-ancient-near-east.md",
+      "title": "Languages of the Ancient Near East",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Chicago",
+      "dateOfObject": "~2000",
+      "verifyAt": "https://www.uchicago.edu/ancient-languages",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0730",
+      "numId": 730,
+      "filename": "S-0730-sumerian-and-akkadian-lexicon.md",
+      "title": "Sumerian and Akkadian Lexicon",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Oxford",
+      "dateOfObject": "~1985",
+      "verifyAt": "https://www.ox.ac.uk/sumerian-lexicon",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0729",
+      "numId": 729,
+      "filename": "S-0729-the-ancient-near-east-a-history.md",
+      "title": "The Ancient Near East: A History",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Museum",
+      "dateOfObject": "~1995",
+      "verifyAt": "https://www.britishmuseum.org/research/ane",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0728",
+      "numId": 728,
+      "filename": "S-0728-etymological-dictionary-of-the-hebrew-language.md",
+      "title": "Etymological Dictionary of the Hebrew Language",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Tel Aviv",
+      "dateOfObject": "~1990",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0727",
+      "numId": 727,
+      "filename": "S-0727-the-book-of-genesis-hebrew-text-and-translation.md",
+      "title": "The Book of Genesis, Hebrew Text and Translation",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Hebrew University of Jerusalem",
+      "dateOfObject": "~2000",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0726",
       "numId": 726,
