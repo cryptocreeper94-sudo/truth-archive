@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-11-29T22:55:34.136Z",
+  "generatedAt": "2026-11-30T04:55:35.786Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 215,
-    "documented": 42,
-    "sources": 643,
-    "citedSources": 383,
+    "claims": 218,
+    "documented": 44,
+    "sources": 649,
+    "citedSources": 389,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0271",
+      "numId": 271,
+      "filename": "C-0271-japheth-lineage-territories.md",
+      "title": "Japheth's Lineage and Associated Peoples",
+      "domain": "Biblical Lineage",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-11-30",
+      "sources": [
+        "S-0737",
+        "S-0738"
+      ],
+      "related": [
+        "C-0019",
+        "C-0020"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0270",
+      "numId": 270,
+      "filename": "C-0270-ham-lineage-territories.md",
+      "title": "Ham's Lineage and Historical Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0735",
+        "S-0736"
+      ],
+      "related": [
+        "C-0019",
+        "C-0020"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0269",
+      "numId": 269,
+      "filename": "C-0269-shem-lineage-territories.md",
+      "title": "Shem's Lineage and Associated Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-11-30",
+      "sources": [
+        "S-0733",
+        "S-0734"
+      ],
+      "related": [
+        "C-0018",
+        "C-0020"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0268",
       "numId": 268,
@@ -3873,6 +3933,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0738",
+      "numId": 738,
+      "filename": "S-0738-josephus-antiquities.md",
+      "title": "Josephus, Antiquities of the Jews, Book I",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Chicago Library",
+      "dateOfObject": "~100 CE",
+      "verifyAt": "https://www.lib.uchicago.edu/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0737",
+      "numId": 737,
+      "filename": "S-0737-hebrew-bible-genesis.md",
+      "title": "The Hebrew Bible (Tanakh), Genesis 10",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Yale University Library",
+      "dateOfObject": "~300 BCE",
+      "verifyAt": "https://library.yale.edu/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0736",
+      "numId": 736,
+      "filename": "S-0736-book-of-jubilees.md",
+      "title": "Book of Jubilees, Chapters 8-9",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Library of Israel",
+      "dateOfObject": "~200 BCE",
+      "verifyAt": "https://www.nli.org.il/en",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0735",
+      "numId": 735,
+      "filename": "S-0735-hebrew-bible-genesis.md",
+      "title": "The Hebrew Bible (Tanakh), Genesis 10",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Museum",
+      "dateOfObject": "~300 BCE",
+      "verifyAt": "https://www.britishmuseum.org/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0734",
+      "numId": 734,
+      "filename": "S-0734-josephus-antiquities.md",
+      "title": "Josephus, Antiquities of the Jews, Book I",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "~100 CE",
+      "verifyAt": "https://www.loc.gov/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0733",
+      "numId": 733,
+      "filename": "S-0733-hebrew-bible-genesis.md",
+      "title": "The Hebrew Bible (Tanakh), Genesis 10-11",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "~300 BCE",
+      "verifyAt": "https://www.bl.uk/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0732",
       "numId": 732,
