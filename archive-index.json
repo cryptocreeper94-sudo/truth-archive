@@ -1,16 +1,56 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-11-30T04:55:35.786Z",
+  "generatedAt": "2026-11-30T10:55:38.215Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 218,
+    "claims": 220,
     "documented": 44,
-    "sources": 649,
-    "citedSources": 389,
+    "sources": 653,
+    "citedSources": 393,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0274",
+      "numId": 274,
+      "filename": "C-0274-tetragrammaton-replacement.md",
+      "title": "Tetragrammaton Replacement in Biblical Texts",
+      "domain": "Biblical Texts",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0743",
+        "S-0744"
+      ],
+      "related": [
+        "C-0033",
+        "C-0046"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0273",
+      "numId": 273,
+      "filename": "C-0273-septuagint-masoretic-variants.md",
+      "title": "Variants between Septuagint and Masoretic Text",
+      "domain": "Biblical Texts",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0741",
+        "S-0742"
+      ],
+      "related": [
+        "C-0045",
+        "C-0046"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0271",
       "numId": 271,
@@ -3933,6 +3973,62 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0744",
+      "numId": 744,
+      "filename": "S-0744-biblia-hebraica-stuttgartensia.md",
+      "title": "Biblia Hebraica Stuttgartensia",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Various Academic Libraries",
+      "dateOfObject": "1977",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0743",
+      "numId": 743,
+      "filename": "S-0743-aleppo-codex.md",
+      "title": "The Aleppo Codex",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Israel Museum",
+      "dateOfObject": "~930 CE",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0742",
+      "numId": 742,
+      "filename": "S-0742-biblia-hebraica-stuttgartensia.md",
+      "title": "Biblia Hebraica Stuttgartensia",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Various Academic Libraries",
+      "dateOfObject": "1977",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0741",
+      "numId": 741,
+      "filename": "S-0741-codex-vaticanus.md",
+      "title": "Codex Vaticanus",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~350 CE",
+      "verifyAt": "https://www.vaticanlibrary.va/en/collections/ancient-manuscripts",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0738",
       "numId": 738,
