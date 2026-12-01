@@ -1,16 +1,35 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-11-30T10:55:38.215Z",
+  "generatedAt": "2026-12-01T22:55:25.495Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 220,
-    "documented": 44,
-    "sources": 653,
-    "citedSources": 393,
+    "claims": 221,
+    "documented": 45,
+    "sources": 655,
+    "citedSources": 395,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0276",
+      "numId": 276,
+      "filename": "C-0276-blue-frequency-reflectance-analysis.md",
+      "title": "Blue Frequency Reflectance Analysis in Wildfires",
+      "domain": "Anomalous Fires",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-01",
+      "sources": [
+        "S-0747",
+        "S-0748"
+      ],
+      "related": [
+        "C-0218"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0274",
       "numId": 274,
@@ -3973,6 +3992,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0748",
+      "numId": 748,
+      "filename": "S-0748-color-reflectance-and-fire-resistance.md",
+      "title": "Color Reflectance and Fire Resistance",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "University of California, Berkeley",
+      "dateOfObject": "2021",
+      "verifyAt": "https://www.berkeley.edu",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0747",
+      "numId": 747,
+      "filename": "S-0747-materials-and-fire-resistance-study.md",
+      "title": "Materials and Fire Resistance Study",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2022",
+      "verifyAt": "https://www.nist.gov",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0744",
       "numId": 744,
