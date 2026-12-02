@@ -1,16 +1,36 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-02T04:55:35.178Z",
+  "generatedAt": "2026-12-02T10:55:25.803Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 224,
+    "claims": 225,
     "documented": 45,
-    "sources": 661,
-    "citedSources": 401,
+    "sources": 663,
+    "citedSources": 403,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0282",
+      "numId": 282,
+      "filename": "C-0282-stadium-construction-photographic-records.md",
+      "title": "Stadium Construction Photographic Records",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0759",
+        "S-0760"
+      ],
+      "related": [
+        "C-0084",
+        "C-0186"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0279",
       "numId": 279,
@@ -4050,6 +4070,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0760",
+      "numId": 760,
+      "filename": "S-0760-yale-bowl-photograph.md",
+      "title": "Photograph of the Yale Bowl Construction",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "1914",
+      "verifyAt": "https://www.loc.gov/item/2003633214/",
+      "imageUrl": "https://www.loc.gov/loc/2003633214.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0759",
+      "numId": 759,
+      "filename": "S-0759-fenway-park-photograph.md",
+      "title": "Photograph of Fenway Park Construction",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "1911",
+      "verifyAt": "https://www.loc.gov/item/2003633210/",
+      "imageUrl": "https://www.loc.gov/loc/2003633210.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0754",
       "numId": 754,
