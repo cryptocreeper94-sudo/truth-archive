@@ -1,16 +1,67 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-03T16:55:50.238Z",
+  "generatedAt": "2026-12-03T22:55:35.517Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 229,
+    "claims": 232,
     "documented": 45,
-    "sources": 671,
-    "citedSources": 411,
+    "sources": 677,
+    "citedSources": 417,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0290",
+      "numId": 290,
+      "filename": "C-0290-antikythera-mechanism.md",
+      "title": "Antikythera Mechanism Analysis",
+      "domain": "Suppressed Finds",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0775",
+        "S-0776"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0289",
+      "numId": 289,
+      "filename": "C-0289-ica-stones.md",
+      "title": "Ica Stones Evidence",
+      "domain": "Suppressed Finds",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0773",
+        "S-0774"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0288",
+      "numId": 288,
+      "filename": "C-0288-acamparo-figurines.md",
+      "title": "Acámbaro Figurines Authenticity",
+      "domain": "Suppressed Finds",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0771",
+        "S-0772"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0287",
       "numId": 287,
@@ -4147,6 +4198,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0776",
+      "numId": 776,
+      "filename": "S-0776-scientific-analysis-antikythera-mechanism.md",
+      "title": "Scientific Analysis of the Antikythera Mechanism",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "Aristotle University of Thessaloniki",
+      "dateOfObject": "2019",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0775",
+      "numId": 775,
+      "filename": "S-0775-antikythera-mechanism-catalog.md",
+      "title": "Antikythera Mechanism: The Story of an Ancient Greek Computer",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "National Archaeological Museum of Athens",
+      "dateOfObject": "1901",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0774",
+      "numId": 774,
+      "filename": "S-0774-report-on-ica-stones.md",
+      "title": "Report on Ica Stones",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "National University of San Luis Gonzaga",
+      "dateOfObject": "2016",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0773",
+      "numId": 773,
+      "filename": "S-0773-ica-stones-catalog.md",
+      "title": "Ica Stones Catalog",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "Museo Regional de Ica",
+      "dateOfObject": "~1970",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0772",
+      "numId": 772,
+      "filename": "S-0772-archaeology-magazine-article.md",
+      "title": "Archaeology Magazine Article on Acámbaro",
+      "tier": "1",
+      "type": "newspaper",
+      "holder": "Archaeological Institute of America",
+      "dateOfObject": "2018",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0771",
+      "numId": 771,
+      "filename": "S-0771-acamparo-figurines-catalog.md",
+      "title": "Acámbaro Figurines Catalog",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "Museo de los Tres Grandes",
+      "dateOfObject": "~1945",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0770",
       "numId": 770,
