@@ -1,16 +1,36 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-03T10:55:39.504Z",
+  "generatedAt": "2026-12-03T16:55:50.238Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 228,
+    "claims": 229,
     "documented": 45,
-    "sources": 669,
-    "citedSources": 409,
+    "sources": 671,
+    "citedSources": 411,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0287",
+      "numId": 287,
+      "filename": "C-0287-atmospheric-anomalies-historical-photos.md",
+      "title": "Atmospheric Anomalies in Historical Construction Documentation",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0769",
+        "S-0770"
+      ],
+      "related": [
+        "C-0228",
+        "C-0135"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0285",
       "numId": 285,
@@ -4127,6 +4147,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0770",
+      "numId": 770,
+      "filename": "S-0770-photograph-of-the-construction-of-the-crystal-palace.md",
+      "title": "Photograph of the Construction of the Crystal Palace",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "1851",
+      "verifyAt": "https://www.loc.gov/pictures/item/2012648837/",
+      "imageUrl": "https://www.loc.gov/pictures/item/2012648837/",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0769",
+      "numId": 769,
+      "filename": "S-0769-photograph-of-the-construction-of-the-washington-monument.md",
+      "title": "Photograph of the Construction of the Washington Monument",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "1884",
+      "verifyAt": "https://www.loc.gov/pictures/item/2012648836/",
+      "imageUrl": "https://www.loc.gov/pictures/item/2012648836/",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0766",
       "numId": 766,
