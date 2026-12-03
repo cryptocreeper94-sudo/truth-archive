@@ -1,16 +1,73 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-02T10:55:25.803Z",
+  "generatedAt": "2026-12-03T10:55:39.504Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 225,
+    "claims": 228,
     "documented": 45,
-    "sources": 663,
-    "citedSources": 403,
+    "sources": 669,
+    "citedSources": 409,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0285",
+      "numId": 285,
+      "filename": "C-0285-thermite-residue-analysis.md",
+      "title": "Thermite Residue Analysis in WTC Debris",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0765",
+        "S-0766"
+      ],
+      "related": [
+        "C-0279"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0284",
+      "numId": 284,
+      "filename": "C-0284-pentagon-entry-hole-analysis.md",
+      "title": "Pentagon Entry Hole Dimensions vs Aircraft Fuselage",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0763",
+        "S-0764"
+      ],
+      "related": [
+        "C-0278"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0283",
+      "numId": 283,
+      "filename": "C-0283-wtc7-freefall-analysis.md",
+      "title": "WTC 7 Freefall Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0761",
+        "S-0762"
+      ],
+      "related": [
+        "C-0277"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0282",
       "numId": 282,
@@ -4070,6 +4127,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0766",
+      "numId": 766,
+      "filename": "S-0766-nist-foia-documents.md",
+      "title": "NIST FOIA Documents on WTC Investigation",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology",
+      "dateOfObject": "2007",
+      "verifyAt": "https://www.nist.gov/el/911-investigation",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0765",
+      "numId": 765,
+      "filename": "S-0765-thermite-residue-study-harrit.md",
+      "title": "Thermite Residue Study by Harrit et al.",
+      "tier": "1",
+      "type": "peer-reviewed",
+      "holder": "Bentham Open",
+      "dateOfObject": "2009",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0764",
+      "numId": 764,
+      "filename": "S-0764-aircraft-impact-analysis-reports.md",
+      "title": "Aircraft Impact Analysis Reports",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology",
+      "dateOfObject": "2005",
+      "verifyAt": "https://www.nist.gov/el/911-investigation",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0763",
+      "numId": 763,
+      "filename": "S-0763-pentagon-impact-damage-assessment.md",
+      "title": "Pentagon Impact Damage Assessment",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "Department of Defense",
+      "dateOfObject": "2001",
+      "verifyAt": "https://www.defense.gov/Portals/1/Documents/pubs/911-Impact-Assessment.pdf",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0762",
+      "numId": 762,
+      "filename": "S-0762-university-of-alaska-fairbanks-study.md",
+      "title": "WTC 7 Finite Element Study by University of Alaska Fairbanks",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "University of Alaska Fairbanks",
+      "dateOfObject": "2020",
+      "verifyAt": "https://www.uaf.edu/cee/wtc7/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0761",
+      "numId": 761,
+      "filename": "S-0761-fema-bpat-report-wtc7.md",
+      "title": "FEMA BPAT Report Appendix C",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "Federal Emergency Management Agency",
+      "dateOfObject": "2008",
+      "verifyAt": "https://www.fema.gov/media-library-data/20130726-1853-25045-2542/fema403_ch9.pdf",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0760",
       "numId": 760,
