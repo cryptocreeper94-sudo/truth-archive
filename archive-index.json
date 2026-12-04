@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-04T05:00:56.313Z",
+  "generatedAt": "2026-12-04T17:02:37.503Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 232,
-    "documented": 45,
-    "sources": 677,
-    "citedSources": 417,
+    "claims": 235,
+    "documented": 47,
+    "sources": 683,
+    "citedSources": 423,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0293",
+      "numId": 293,
+      "filename": "C-0293-japheth-lineage-territories.md",
+      "title": "Japheth's Lineage and Associated Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-04",
+      "sources": [
+        "S-0781",
+        "S-0782"
+      ],
+      "related": [
+        "C-0088",
+        "C-0194"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0292",
+      "numId": 292,
+      "filename": "C-0292-ham-lineage-territories.md",
+      "title": "Ham's Lineage and Associated Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0779",
+        "S-0780"
+      ],
+      "related": [
+        "C-0081",
+        "C-0193"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0291",
+      "numId": 291,
+      "filename": "C-0291-shem-lineage-territories.md",
+      "title": "Shem's Lineage and Associated Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-04",
+      "sources": [
+        "S-0777",
+        "S-0778"
+      ],
+      "related": [
+        "C-0061",
+        "C-0192"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0290",
       "numId": 290,
@@ -4198,6 +4258,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0782",
+      "numId": 782,
+      "filename": "S-0782-josephus-antiquities.md",
+      "title": "Josephus Antiquities I.6",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Harvard University Press",
+      "dateOfObject": "1926",
+      "verifyAt": "https://www.hup.harvard.edu/catalog.php?isbn=9780674992511",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0781",
+      "numId": 781,
+      "filename": "S-0781-genesis-septuagint.md",
+      "title": "Genesis 10 (Septuagint)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~4th century",
+      "verifyAt": "https://www.vaticanlibrary.va/en/collections/codices.html",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0780",
+      "numId": 780,
+      "filename": "S-0780-kebra-nagast.md",
+      "title": "Kebra Nagast",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Bodleian Library",
+      "dateOfObject": "14th century",
+      "verifyAt": "https://digital.bodleian.ox.ac.uk/inquire/p/5b7a1c6e-5d80-4cf3-8b1b-64f8b7a5b41c",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0779",
+      "numId": 779,
+      "filename": "S-0779-genesis-masoretic.md",
+      "title": "Genesis 10 (Masoretic Text)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Library of Israel",
+      "dateOfObject": "~11th century",
+      "verifyAt": "https://www.nli.org.il/en/manuscripts/NNL_MANUSCRIPT",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0778",
+      "numId": 778,
+      "filename": "S-0778-septuagint-genesis.md",
+      "title": "Septuagint (LXX) of Genesis 10",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "~5th century",
+      "verifyAt": "https://www.bl.uk/collection-items/septuagint-genesis",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0777",
+      "numId": 777,
+      "filename": "S-0777-josephus-antiquities.md",
+      "title": "Josephus Antiquities I.6",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Harvard University Press",
+      "dateOfObject": "1926",
+      "verifyAt": "https://www.hup.harvard.edu/catalog.php?isbn=9780674992511",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0776",
       "numId": 776,
