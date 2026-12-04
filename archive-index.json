@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-04T17:02:37.503Z",
+  "generatedAt": "2026-12-04T23:02:21.632Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 235,
-    "documented": 47,
-    "sources": 683,
-    "citedSources": 423,
+    "claims": 238,
+    "documented": 48,
+    "sources": 689,
+    "citedSources": 429,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0296",
+      "numId": 296,
+      "filename": "C-0296-council-of-nicaea-records.md",
+      "title": "Council of Nicaea and Its Decisions on Biblical Texts",
+      "domain": "Biblical Texts",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-04",
+      "sources": [
+        "S-0787",
+        "S-0788"
+      ],
+      "related": [
+        "C-0047",
+        "C-0048"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0295",
+      "numId": 295,
+      "filename": "C-0295-septuagint-masoretic-variants.md",
+      "title": "Variants Between the Septuagint and the Masoretic Text",
+      "domain": "Biblical Texts",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0785",
+        "S-0786"
+      ],
+      "related": [
+        "C-0045",
+        "C-0046"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0294",
+      "numId": 294,
+      "filename": "C-0294-tetragrammaton-replacement.md",
+      "title": "Tetragrammaton Replacement in Biblical Texts",
+      "domain": "Biblical Texts",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0783",
+        "S-0784"
+      ],
+      "related": [
+        "C-0003",
+        "C-0042"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0293",
       "numId": 293,
@@ -4258,6 +4318,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0788",
+      "numId": 788,
+      "filename": "S-0788-historical-accounts-council.md",
+      "title": "Historical Accounts of the Council of Nicaea",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "~400 CE",
+      "verifyAt": "https://www.bl.uk",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0787",
+      "numId": 787,
+      "filename": "S-0787-nicene-creed-manuscript.md",
+      "title": "The Nicene Creed Manuscript",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~325 CE",
+      "verifyAt": "https://www.vaticanlibrary.va",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0786",
+      "numId": 786,
+      "filename": "S-0786-aleppo-codex.md",
+      "title": "Masoretic Text (Aleppo Codex)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Israel Museum",
+      "dateOfObject": "~925 CE",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0785",
+      "numId": 785,
+      "filename": "S-0785-septuagint-codex-vaticanus.md",
+      "title": "Septuagint Manuscript (Codex Vaticanus)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~350 CE",
+      "verifyAt": "https://www.vaticanlibrary.va",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0784",
+      "numId": 784,
+      "filename": "S-0784-leningrad-codex.md",
+      "title": "Masoretic Text (Leningrad Codex)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Library of Russia",
+      "dateOfObject": "~1008 CE",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0783",
+      "numId": 783,
+      "filename": "S-0783-great-isaiah-scroll.md",
+      "title": "The Great Isaiah Scroll (1QIsa^a)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Israel Antiquities Authority",
+      "dateOfObject": "~150 BCE",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0782",
       "numId": 782,
