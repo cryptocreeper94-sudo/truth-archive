@@ -1,16 +1,36 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-04T23:02:21.632Z",
+  "generatedAt": "2026-12-05T23:02:12.899Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 238,
+    "claims": 239,
     "documented": 48,
-    "sources": 689,
-    "citedSources": 429,
+    "sources": 691,
+    "citedSources": 431,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0298",
+      "numId": 298,
+      "filename": "C-0298-atmospheric-anomalies-in-historical-construction.md",
+      "title": "Atmospheric Anomalies in Historical Construction Documentation",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0791",
+        "S-0792"
+      ],
+      "related": [
+        "C-0186",
+        "C-0194"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0296",
       "numId": 296,
@@ -4318,6 +4338,38 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0792",
+      "numId": 792,
+      "filename": "S-0792-national-archives-atmospheric-studies.md",
+      "title": "National Archives Atmospheric Studies",
+      "tier": "1",
+      "type": "photograph",
+      "holder": "National Archives",
+      "dateOfObject": "1880s",
+      "verifyAt": "https://www.archives.gov/research",
+      "imageUrl": "",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/National_Archives_and_Records_Administration"
+      ],
+      "cited": true
+    },
+    {
+      "id": "S-0791",
+      "numId": 791,
+      "filename": "S-0791-smithsonian-19th-century-photos.md",
+      "title": "Smithsonian Institution 19th Century Construction Photos",
+      "tier": "1",
+      "type": "photograph",
+      "holder": "Smithsonian Institution",
+      "dateOfObject": "1880s",
+      "verifyAt": "https://www.si.edu/collections",
+      "imageUrl": "",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/Smithsonian_Institution"
+      ],
+      "cited": true
+    },
     {
       "id": "S-0788",
       "numId": 788,
