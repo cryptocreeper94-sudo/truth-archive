@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-06T05:02:10.788Z",
+  "generatedAt": "2026-12-06T23:02:27.362Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 240,
+    "claims": 243,
     "documented": 48,
-    "sources": 693,
-    "citedSources": 433,
+    "sources": 699,
+    "citedSources": 439,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0304",
+      "numId": 304,
+      "filename": "C-0304-thermite-residue-analysis.md",
+      "title": "Thermite Residue Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0803",
+        "S-0804"
+      ],
+      "related": [
+        "C-0247",
+        "C-0252"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0303",
+      "numId": 303,
+      "filename": "C-0303-pentagon-entry-hole-analysis.md",
+      "title": "Pentagon Entry Hole Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0801",
+        "S-0802"
+      ],
+      "related": [
+        "C-0248",
+        "C-0251"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0302",
+      "numId": 302,
+      "filename": "C-0302-wtc7-freefall-analysis.md",
+      "title": "WTC 7 Freefall Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0799",
+        "S-0800"
+      ],
+      "related": [
+        "C-0249",
+        "C-0250"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0301",
       "numId": 301,
@@ -4355,6 +4415,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0804",
+      "numId": 804,
+      "filename": "S-0804-nist-ncstar-1-5.md",
+      "title": "NIST NCSTAR 1-5",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2005",
+      "verifyAt": "https://www.nist.gov/system/files/documents/2017/08/22/ncstar1-5.pdf",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0803",
+      "numId": 803,
+      "filename": "S-0803-harrit-thermite-analysis.md",
+      "title": "Harrit et al. Thermite Analysis",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Bentham Open",
+      "dateOfObject": "2009",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0802",
+      "numId": 802,
+      "filename": "S-0802-nist-foia-documents.md",
+      "title": "NIST FOIA Documents",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2006",
+      "verifyAt": "https://www.nist.gov/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0801",
+      "numId": 801,
+      "filename": "S-0801-asce-pentagon-report.md",
+      "title": "ASCE Pentagon Report",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "American Society of Civil Engineers (ASCE)",
+      "dateOfObject": "2002",
+      "verifyAt": "https://www.asce.org/engineering-issues/pentagon-report/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0800",
+      "numId": 800,
+      "filename": "S-0800-uwaf-wtc7-finite-element-study.md",
+      "title": "University of Alaska Fairbanks WTC7 Finite Element Study",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Alaska Fairbanks",
+      "dateOfObject": "2020",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0799",
+      "numId": 799,
+      "filename": "S-0799-fema-bpat-report-appendix-c.md",
+      "title": "FEMA BPAT Report Appendix C",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2002",
+      "verifyAt": "https://www.nist.gov/system/files/documents/2017/08/22/ncstar1-8.pdf",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0798",
       "numId": 798,
