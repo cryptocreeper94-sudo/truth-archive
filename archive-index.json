@@ -1,16 +1,36 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-06T23:02:27.362Z",
+  "generatedAt": "2026-12-07T05:02:13.939Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 243,
+    "claims": 244,
     "documented": 48,
-    "sources": 699,
-    "citedSources": 439,
+    "sources": 701,
+    "citedSources": 441,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0306",
+      "numId": 306,
+      "filename": "C-0306-atmospheric-anomalies-in-historical-construction.md",
+      "title": "Atmospheric Anomalies in Historical Construction Documentation",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0807",
+        "S-0808"
+      ],
+      "related": [
+        "C-0084",
+        "C-0106"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0304",
       "numId": 304,
@@ -4415,6 +4435,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0808",
+      "numId": 808,
+      "filename": "S-0808-eiffel-tower-construction-records.md",
+      "title": "Eiffel Tower Construction Records",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Musée d'Orsay",
+      "dateOfObject": "1889",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0807",
+      "numId": 807,
+      "filename": "S-0807-eiffel-tower-construction-photos.md",
+      "title": "Eiffel Tower Construction Photographs",
+      "tier": "1",
+      "type": "photographic",
+      "holder": "Library of Congress",
+      "dateOfObject": "1889",
+      "verifyAt": "https://www.loc.gov/item/2012648597/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0804",
       "numId": 804,
