@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-07T05:02:13.939Z",
+  "generatedAt": "2026-12-09T05:02:24.240Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 244,
-    "documented": 48,
-    "sources": 701,
-    "citedSources": 441,
+    "claims": 247,
+    "documented": 49,
+    "sources": 707,
+    "citedSources": 447,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0309",
+      "numId": 309,
+      "filename": "C-0309-babel-linguistic-diversification.md",
+      "title": "Tower of Babel Narrative vs. Linguistic Diversification",
+      "domain": "Etymology",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-09",
+      "sources": [
+        "S-0813",
+        "S-0814"
+      ],
+      "related": [
+        "C-0241",
+        "C-0254"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0308",
+      "numId": 308,
+      "filename": "C-0308-assyria-asshur-connection.md",
+      "title": "The Connection Between Assyria and Asshur",
+      "domain": "Etymology",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0811",
+        "S-0812"
+      ],
+      "related": [
+        "C-0240",
+        "C-0253"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0307",
+      "numId": 307,
+      "filename": "C-0307-hebrew-name-meanings.md",
+      "title": "Hebrew Name Meanings and Etymological Roots",
+      "domain": "Etymology",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0809",
+        "S-0810"
+      ],
+      "related": [
+        "C-0242",
+        "C-0266"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0306",
       "numId": 306,
@@ -4435,6 +4495,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0814",
+      "numId": 814,
+      "filename": "S-0814-linguistic-diversity-archaeological-survey.md",
+      "title": "Linguistic Diversity Archaeological Survey",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "University of Cambridge",
+      "dateOfObject": "~2016",
+      "verifyAt": "https://www.cam.ac.uk",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0813",
+      "numId": 813,
+      "filename": "S-0813-babel-narrative-linguistic-implications.md",
+      "title": "Tower of Babel Linguistic Implications Manuscript",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "~2012",
+      "verifyAt": "https://www.loc.gov",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0812",
+      "numId": 812,
+      "filename": "S-0812-assyria-etymology-institutional-record.md",
+      "title": "Assyria Etymology Institutional Record",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "University of Oxford",
+      "dateOfObject": "~2018",
+      "verifyAt": "https://www.ox.ac.uk",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0811",
+      "numId": 811,
+      "filename": "S-0811-asshur-archaeological-survey.md",
+      "title": "Asshur Archaeological Survey Report",
+      "tier": "1",
+      "type": "archaeological-survey",
+      "holder": "British Museum",
+      "dateOfObject": "~2015",
+      "verifyAt": "https://www.britishmuseum.org",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0810",
+      "numId": 810,
+      "filename": "S-0810-linguistic-roots-government-record.md",
+      "title": "Linguistic Roots Analysis Government Record",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Library of Israel",
+      "dateOfObject": "~2010",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0809",
+      "numId": 809,
+      "filename": "S-0809-hebrew-names-etymology.md",
+      "title": "Hebrew Names Etymology Manuscript",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Hebrew University of Jerusalem",
+      "dateOfObject": "~2000",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0808",
       "numId": 808,
