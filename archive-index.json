@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-09T05:02:24.240Z",
+  "generatedAt": "2026-12-09T11:02:29.472Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 247,
-    "documented": 49,
-    "sources": 707,
-    "citedSources": 447,
+    "claims": 250,
+    "documented": 50,
+    "sources": 713,
+    "citedSources": 453,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0312",
+      "numId": 312,
+      "filename": "C-0312-japheth-lineage-territories.md",
+      "title": "Japheth's Lineage and Associated Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0819",
+        "S-0820"
+      ],
+      "related": [
+        "C-0119",
+        "C-0120"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0311",
+      "numId": 311,
+      "filename": "C-0311-ham-lineage-territories.md",
+      "title": "Ham's Lineage and Associated Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0817",
+        "S-0818"
+      ],
+      "related": [
+        "C-0119",
+        "C-0120"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0310",
+      "numId": 310,
+      "filename": "C-0310-shem-lineage-territories.md",
+      "title": "Shem's Lineage and Associated Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-09",
+      "sources": [
+        "S-0815",
+        "S-0816"
+      ],
+      "related": [
+        "C-0119",
+        "C-0121"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0309",
       "numId": 309,
@@ -4495,6 +4555,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0820",
+      "numId": 820,
+      "filename": "S-0820-book-of-jubilees.md",
+      "title": "Book of Jubilees",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Bodleian Library",
+      "dateOfObject": "~150",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0819",
+      "numId": 819,
+      "filename": "S-0819-genesis-10-11-manuscript.md",
+      "title": "Genesis 10 and 11 Manuscript",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "The British Library",
+      "dateOfObject": "~1500",
+      "verifyAt": "https://www.bl.uk/collection-items/the-bible-in-english",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0818",
+      "numId": 818,
+      "filename": "S-0818-josephus-antiquities.md",
+      "title": "Josephus' Antiquities of the Jews",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "The British Library",
+      "dateOfObject": "~93",
+      "verifyAt": "https://www.bl.uk/collection-items/josephus-antiquities-of-the-jews",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0817",
+      "numId": 817,
+      "filename": "S-0817-book-of-jubilees.md",
+      "title": "Book of Jubilees",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Bodleian Library",
+      "dateOfObject": "~150",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0816",
+      "numId": 816,
+      "filename": "S-0816-josephus-antiquities.md",
+      "title": "Josephus' Antiquities of the Jews",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "The British Library",
+      "dateOfObject": "~93",
+      "verifyAt": "https://www.bl.uk/collection-items/josephus-antiquities-of-the-jews",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0815",
+      "numId": 815,
+      "filename": "S-0815-genesis-10-11-manuscript.md",
+      "title": "Genesis 10 and 11 Manuscript",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "The British Library",
+      "dateOfObject": "~1500",
+      "verifyAt": "https://www.bl.uk/collection-items/the-bible-in-english",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0814",
       "numId": 814,
