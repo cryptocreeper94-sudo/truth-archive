@@ -1,16 +1,67 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-09T17:02:49.932Z",
+  "generatedAt": "2026-12-09T23:02:33.074Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 253,
+    "claims": 256,
     "documented": 53,
-    "sources": 719,
-    "citedSources": 459,
+    "sources": 725,
+    "citedSources": 465,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0318",
+      "numId": 318,
+      "filename": "C-0318-phantom-time-hypothesis.md",
+      "title": "Phantom Time Hypothesis and Its Historical Context",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0831",
+        "S-0832"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0317",
+      "numId": 317,
+      "filename": "C-0317-british-calendar-act-1750.md",
+      "title": "British Calendar Act of 1750 and Its Implications",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0829",
+        "S-0830"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0316",
+      "numId": 316,
+      "filename": "C-0316-inter-gravissimas-1582.md",
+      "title": "Inter Gravissimas and the Gregorian Calendar Reform of 1582",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0827",
+        "S-0828"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0315",
       "numId": 315,
@@ -4614,6 +4665,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0832",
+      "numId": 832,
+      "filename": "S-0832-historical-analysis-middle-ages.md",
+      "title": "Historical Analysis of the Middle Ages",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Institute of Historical Research",
+      "dateOfObject": "1990",
+      "verifyAt": "https://www.history.ac.uk/resources/phantom-time-hypothesis",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0831",
+      "numId": 831,
+      "filename": "S-0831-phantom-time-hypothesis.md",
+      "title": "Phantom Time Hypothesis: An Overview",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Munich Library",
+      "dateOfObject": "1990",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0830",
+      "numId": 830,
+      "filename": "S-0830-transition-gregorian-calendar-britain.md",
+      "title": "The Transition to the Gregorian Calendar in Britain",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "British Library",
+      "dateOfObject": "1752",
+      "verifyAt": "https://www.bl.uk/collection-items/the-transition-to-the-gregorian-calendar-in-britain",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0829",
+      "numId": 829,
+      "filename": "S-0829-calendar-act-1750.md",
+      "title": "Calendar Act 1750",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Archives of the UK",
+      "dateOfObject": "1750",
+      "verifyAt": "https://www.nationalarchives.gov.uk/education/resources/calendar-act-1750/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0828",
+      "numId": 828,
+      "filename": "S-0828-gregorian-calendar-papal-bull.md",
+      "title": "The Gregorian Calendar and the Papal Bull Inter Gravissimas",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "British Library",
+      "dateOfObject": "1582",
+      "verifyAt": "https://www.bl.uk/collection-items/the-gregorian-calendar",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0827",
+      "numId": 827,
+      "filename": "S-0827-papal-bull-inter-gravissimas.md",
+      "title": "Papal Bull Inter Gravissimas",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Secret Archives",
+      "dateOfObject": "1582",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0826",
       "numId": 826,
