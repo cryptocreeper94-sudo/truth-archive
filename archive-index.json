@@ -1,16 +1,75 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-09T11:02:29.472Z",
+  "generatedAt": "2026-12-09T17:02:49.932Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 250,
-    "documented": 50,
-    "sources": 713,
-    "citedSources": 453,
+    "claims": 253,
+    "documented": 53,
+    "sources": 719,
+    "citedSources": 459,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0315",
+      "numId": 315,
+      "filename": "C-0315-tetragrammaton-replacement.md",
+      "title": "Replacement of the Tetragrammaton in Biblical Texts",
+      "domain": "Biblical Texts",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-09",
+      "sources": [
+        "S-0825",
+        "S-0826"
+      ],
+      "related": [
+        "C-0045",
+        "C-0046"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0314",
+      "numId": 314,
+      "filename": "C-0314-kjv-removed-books.md",
+      "title": "Books Removed from the KJV",
+      "domain": "Biblical Texts",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-09",
+      "sources": [
+        "S-0823",
+        "S-0824"
+      ],
+      "related": [
+        "C-0044"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0313",
+      "numId": 313,
+      "filename": "C-0313-dead-sea-scrolls-septuagint-variants.md",
+      "title": "Variants Between the Dead Sea Scrolls and the Septuagint",
+      "domain": "Biblical Texts",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-09",
+      "sources": [
+        "S-0821",
+        "S-0822"
+      ],
+      "related": [
+        "C-0045",
+        "C-0046"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0312",
       "numId": 312,
@@ -4555,6 +4614,100 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0826",
+      "numId": 826,
+      "filename": "S-0826-nrsb.md",
+      "title": "New Revised Standard Version",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "American Bible Society",
+      "dateOfObject": "1989",
+      "verifyAt": "https://www.americanbible.org/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0825",
+      "numId": 825,
+      "filename": "S-0825-leningrad-codex.md",
+      "title": "Leningrad Codex",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Library of Russia",
+      "dateOfObject": "~1008 CE",
+      "verifyAt": "http://www.nlr.ru/eng/",
+      "imageUrl": "https://commons.wikimedia.org/wiki/File:Leningrad_Codex.jpg",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/Leningrad_Codex"
+      ],
+      "cited": true
+    },
+    {
+      "id": "S-0824",
+      "numId": 824,
+      "filename": "S-0824-bodleian-apocrypha.md",
+      "title": "Apocrypha Edition of the KJV",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Bodleian Library",
+      "dateOfObject": "1611",
+      "verifyAt": "https://www.bodleian.ox.ac.uk/",
+      "imageUrl": "https://commons.wikimedia.org/wiki/File:Apocrypha_Bible.jpg",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/Apocrypha"
+      ],
+      "cited": true
+    },
+    {
+      "id": "S-0823",
+      "numId": 823,
+      "filename": "S-0823-king-james-version.md",
+      "title": "The Authorized Version of the Bible",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "1611",
+      "verifyAt": "https://www.bl.uk/collection-items/the-first-edition-of-the-king-james-bible",
+      "imageUrl": "https://commons.wikimedia.org/wiki/File:King_James_Bible.jpg",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/King_James_Version"
+      ],
+      "cited": true
+    },
+    {
+      "id": "S-0822",
+      "numId": 822,
+      "filename": "S-0822-codex-vaticanus.md",
+      "title": "Codex Vaticanus",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~350 CE",
+      "verifyAt": "https://www.vaticanlibrary.va/",
+      "imageUrl": "https://commons.wikimedia.org/wiki/File:Codex_Vaticanus.jpg",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/Codex_Vaticanus"
+      ],
+      "cited": true
+    },
+    {
+      "id": "S-0821",
+      "numId": 821,
+      "filename": "S-0821-great-isaiah-scroll.md",
+      "title": "Great Isaiah Scroll",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Israel Museum",
+      "dateOfObject": "~150 BCE",
+      "verifyAt": "https://www.imj.org.il/en/exhibitions/great-isaiah-scroll",
+      "imageUrl": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+      "externalRefs": [
+        "https://en.wikipedia.org/wiki/Great_Isaiah_Scroll"
+      ],
+      "cited": true
+    },
     {
       "id": "S-0820",
       "numId": 820,
