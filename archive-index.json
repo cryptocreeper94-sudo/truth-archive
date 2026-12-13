@@ -1,16 +1,35 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-10T17:02:43.920Z",
+  "generatedAt": "2026-12-13T11:02:13.752Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 259,
+    "claims": 260,
     "documented": 54,
-    "sources": 731,
-    "citedSources": 471,
+    "sources": 733,
+    "citedSources": 473,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0323",
+      "numId": 323,
+      "filename": "C-0323-atmospheric-anomalies-in-historical-construction.md",
+      "title": "Atmospheric anomalies in historical construction documentation",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0841",
+        "S-0842"
+      ],
+      "related": [
+        "C-0301"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0321",
       "numId": 321,
@@ -4722,6 +4741,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0842",
+      "numId": 842,
+      "filename": "S-0842-colosseum-photograph.md",
+      "title": "Colosseum Construction Photograph",
+      "tier": "1",
+      "type": "photograph",
+      "holder": "Rome's National Museum",
+      "dateOfObject": "70",
+      "verifyAt": "https://www.museonazionale.rome.it/en/colosseum-photos",
+      "imageUrl": "https://www.museonazionale.rome.it/en/colosseum-photos",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0841",
+      "numId": 841,
+      "filename": "S-0841-crystal-palace-photograph.md",
+      "title": "Crystal Palace Photograph",
+      "tier": "1",
+      "type": "photograph",
+      "holder": "British Library",
+      "dateOfObject": "1851",
+      "verifyAt": "https://www.bl.uk/collection-items/crystal-palace-photograph",
+      "imageUrl": "https://www.bl.uk/collection-items/crystal-palace-photograph",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0838",
       "numId": 838,
