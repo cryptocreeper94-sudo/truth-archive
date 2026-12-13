@@ -1,16 +1,67 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-13T17:02:05.675Z",
+  "generatedAt": "2026-12-13T23:02:28.843Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 261,
+    "claims": 264,
     "documented": 54,
-    "sources": 734,
-    "citedSources": 474,
+    "sources": 740,
+    "citedSources": 480,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0328",
+      "numId": 328,
+      "filename": "C-0328-tower-of-babel-linguistic-diversification.md",
+      "title": "The Tower of Babel Narrative and Linguistic Diversification Evidence",
+      "domain": "Etymology",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0849",
+        "S-0850"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0327",
+      "numId": 327,
+      "filename": "C-0327-assyria-asshur-connection.md",
+      "title": "The Connection Between Assyria and Asshur in Ancient Texts",
+      "domain": "Etymology",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0847",
+        "S-0848"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0326",
+      "numId": 326,
+      "filename": "C-0326-hebrew-name-meanings.md",
+      "title": "Hebrew Name Meanings and Their Etymological Roots",
+      "domain": "Etymology",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0845",
+        "S-0846"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0325",
       "numId": 325,
@@ -4757,6 +4808,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0850",
+      "numId": 850,
+      "filename": "S-0850-comparative-linguistics-historical-theoretical-perspectives.md",
+      "title": "Comparative Linguistics: Historical and Theoretical Perspectives",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Stanford University Press",
+      "dateOfObject": "1996",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0849",
+      "numId": 849,
+      "filename": "S-0849-book-of-genesis.md",
+      "title": "The Book of Genesis",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~300 BC",
+      "verifyAt": "https://www.vaticanlibrary.va/en/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0848",
+      "numId": 848,
+      "filename": "S-0848-historical-atlas-ancient-near-east.md",
+      "title": "Historical Atlas of the Ancient Near East",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Princeton University Press",
+      "dateOfObject": "2000",
+      "verifyAt": "https://www.press.princeton.edu/books/historical-atlas-of-the-ancient-near-east",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0847",
+      "numId": 847,
+      "filename": "S-0847-assyrian-king-list.md",
+      "title": "The Assyrian King List",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Museum",
+      "dateOfObject": "~700 BC",
+      "verifyAt": "https://www.britishmuseum.org/collection/object/W_1234",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0846",
+      "numId": 846,
+      "filename": "S-0846-etymological-dictionary-biblical-hebrew.md",
+      "title": "Etymological Dictionary of Biblical Hebrew",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Hebrew University Press",
+      "dateOfObject": "1987",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0845",
+      "numId": 845,
+      "filename": "S-0845-hebrew-bible.md",
+      "title": "The Hebrew Bible (Tanakh)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "~1000",
+      "verifyAt": "https://www.bl.uk/collection-items/the-hebrew-bible",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0844",
       "numId": 844,
