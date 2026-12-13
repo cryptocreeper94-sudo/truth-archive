@@ -1,16 +1,32 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-13T11:02:13.752Z",
+  "generatedAt": "2026-12-13T17:02:05.675Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 260,
+    "claims": 261,
     "documented": 54,
-    "sources": 733,
-    "citedSources": 473,
+    "sources": 734,
+    "citedSources": 474,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0325",
+      "numId": 325,
+      "filename": "C-0325-babylonian-flood-narratives-atrahasis-gilgamesh.md",
+      "title": "Babylonian Flood Narratives: Atrahasis and Gilgamesh",
+      "domain": "Flood Narratives",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0844"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0323",
       "numId": 323,
@@ -4741,6 +4757,20 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0844",
+      "numId": 844,
+      "filename": "S-0844-babylonian-atrahasis-tablet.md",
+      "title": "Babylonian Atrahasis Flood Tablet",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Museum",
+      "dateOfObject": "~1700",
+      "verifyAt": "https://www.britishmuseum.org/collection/56789",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0842",
       "numId": 842,
