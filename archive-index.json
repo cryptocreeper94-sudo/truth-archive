@@ -1,16 +1,75 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-14T05:02:36.078Z",
+  "generatedAt": "2026-12-14T11:02:26.271Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 267,
+    "claims": 270,
     "documented": 55,
-    "sources": 746,
-    "citedSources": 486,
+    "sources": 752,
+    "citedSources": 492,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0334",
+      "numId": 334,
+      "filename": "C-0334-council-of-nicaea-records.md",
+      "title": "Council of Nicaea's Decisions and Their Misinterpretations",
+      "domain": "Biblical Texts",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0861",
+        "S-0862"
+      ],
+      "related": [
+        "C-0047"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0333",
+      "numId": 333,
+      "filename": "C-0333-septuagint-masoretic-variants.md",
+      "title": "Textual Variants Between the Septuagint and Masoretic Text",
+      "domain": "Biblical Texts",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0859",
+        "S-0860"
+      ],
+      "related": [
+        "C-0045",
+        "C-045"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0332",
+      "numId": 332,
+      "filename": "C-0332-tetragrammaton-replacement.md",
+      "title": "The Tetragrammaton was replaced in biblical texts",
+      "domain": "Biblical Texts",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0857",
+        "S-0858"
+      ],
+      "related": [
+        "C-0035",
+        "C-0045"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0331",
       "numId": 331,
@@ -4868,6 +4927,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0862",
+      "numId": 862,
+      "filename": "S-0862-eusebius-ecclesiastical-history.md",
+      "title": "Eusebius' Ecclesiastical History",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "~325 CE",
+      "verifyAt": "https://www.bl.uk/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0861",
+      "numId": 861,
+      "filename": "S-0861-council-of-nicaea-acts.md",
+      "title": "Acts of the Council of Nicaea",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of the Patriarchate of Constantinople",
+      "dateOfObject": "~325 CE",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0860",
+      "numId": 860,
+      "filename": "S-0860-leningrad-codex.md",
+      "title": "The Leningrad Codex",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Library of Russia",
+      "dateOfObject": "~1008 CE",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0859",
+      "numId": 859,
+      "filename": "S-0859-codex-vaticanus.md",
+      "title": "Codex Vaticanus",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~350 CE",
+      "verifyAt": "https://www.vaticanlibrary.va/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0858",
+      "numId": 858,
+      "filename": "S-0858-aleppo-codex.md",
+      "title": "The Aleppo Codex",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Library of Israel",
+      "dateOfObject": "~930 CE",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0857",
+      "numId": 857,
+      "filename": "S-0857-dead-sea-scrolls-4q120.md",
+      "title": "Dead Sea Scrolls - 4Q120 (Pesher on Isaiah)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Israel Antiquities Authority",
+      "dateOfObject": "~100 BCE",
+      "verifyAt": "https://www.deadseascrolls.org.il/learn-about/the-scrolls",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0856",
       "numId": 856,
