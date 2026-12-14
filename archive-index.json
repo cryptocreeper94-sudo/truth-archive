@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-13T23:02:28.843Z",
+  "generatedAt": "2026-12-14T05:02:36.078Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 264,
-    "documented": 54,
-    "sources": 740,
-    "citedSources": 480,
+    "claims": 267,
+    "documented": 55,
+    "sources": 746,
+    "citedSources": 486,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0331",
+      "numId": 331,
+      "filename": "C-0331-ethiopian-solomonic-lineage.md",
+      "title": "Ethiopian Solomonic Lineage through Kebra Nagast",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0855",
+        "S-0856"
+      ],
+      "related": [
+        "C-0121",
+        "C-0192"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0330",
+      "numId": 330,
+      "filename": "C-0330-septuagint-masoretic-chronological-differences.md",
+      "title": "Septuagint vs Masoretic Chronological Differences",
+      "domain": "Biblical Lineage",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-14",
+      "sources": [
+        "S-0853",
+        "S-0854"
+      ],
+      "related": [
+        "C-0042",
+        "C-0035"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0329",
+      "numId": 329,
+      "filename": "C-0329-shem-ham-japheth-genealogies.md",
+      "title": "Genealogies of Shem, Ham, and Japheth",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0851",
+        "S-0852"
+      ],
+      "related": [
+        "C-0086",
+        "C-0192"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0328",
       "numId": 328,
@@ -4808,6 +4868,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0856",
+      "numId": 856,
+      "filename": "S-0856-historical-manuscripts.md",
+      "title": "Historical Manuscripts Supporting Solomonic Lineage",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Museum",
+      "dateOfObject": "~1400",
+      "verifyAt": "https://www.britishmuseum.org",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Historical_Manuscripts.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0855",
+      "numId": 855,
+      "filename": "S-0855-kebra-nagast.md",
+      "title": "Kebra Nagast",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Ethiopian Orthodox Tewahedo Church",
+      "dateOfObject": "~1300",
+      "verifyAt": "",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Kebra_Nagast.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0854",
+      "numId": 854,
+      "filename": "S-0854-masoretic-text.md",
+      "title": "Masoretic Text",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Bodleian Library",
+      "dateOfObject": "~1000",
+      "verifyAt": "https://www.bodleian.ox.ac.uk",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Masoretic_Text.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0853",
+      "numId": 853,
+      "filename": "S-0853-septuagint-text.md",
+      "title": "Septuagint Text",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~300",
+      "verifyAt": "https://www.vaticanlibrary.va/en",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Septuagint.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0852",
+      "numId": 852,
+      "filename": "S-0852-1-chronicles-1-masoretic-text.md",
+      "title": "1 Chronicles 1 (Masoretic Text)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "~1000",
+      "verifyAt": "https://www.bl.uk/collection-items/hebrew-bible",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/1_Chronicles_1_Masoretic_Text.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0851",
+      "numId": 851,
+      "filename": "S-0851-genesis-10-masoretic-text.md",
+      "title": "Genesis 10 (Masoretic Text)",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "National Library of Israel",
+      "dateOfObject": "~1000",
+      "verifyAt": "",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Genesis_10_Masoretic_Text.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0850",
       "numId": 850,
