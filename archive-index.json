@@ -1,16 +1,56 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-15T17:02:55.789Z",
+  "generatedAt": "2026-12-15T23:02:19.541Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 273,
+    "claims": 275,
     "documented": 57,
-    "sources": 758,
-    "citedSources": 498,
+    "sources": 762,
+    "citedSources": 502,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0340",
+      "numId": 340,
+      "filename": "C-0340-stadium-construction-photographic-records.md",
+      "title": "Stadium Construction Photographic Records vs Claimed Timelines",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0873",
+        "S-0874"
+      ],
+      "related": [
+        "C-0227",
+        "C-0128"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0339",
+      "numId": 339,
+      "filename": "C-0339-atmospheric-anomalies-historical-construction.md",
+      "title": "Atmospheric Anomalies in Historical Construction Documentation",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0871",
+        "S-0872"
+      ],
+      "related": [
+        "C-0129",
+        "C-0186"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0337",
       "numId": 337,
@@ -4987,6 +5027,62 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0874",
+      "numId": 874,
+      "filename": "S-0874-polo-grounds-photographs.md",
+      "title": "Polo Grounds Construction Photographs",
+      "tier": "1",
+      "type": "photographic",
+      "holder": "Library of Congress",
+      "dateOfObject": "1911",
+      "verifyAt": "https://www.loc.gov/pictures/item/nypl-1911/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0873",
+      "numId": 873,
+      "filename": "S-0873-colosseum-construction-records.md",
+      "title": "Colosseum Construction Records",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Vatican Archives",
+      "dateOfObject": "80",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0872",
+      "numId": 872,
+      "filename": "S-0872-washington-monument-records.md",
+      "title": "Washington Monument Construction Records",
+      "tier": "1",
+      "type": "institutional-record",
+      "holder": "Smithsonian Institution",
+      "dateOfObject": "1978",
+      "verifyAt": "https://www.si.edu/archives",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0871",
+      "numId": 871,
+      "filename": "S-0871-crystal-palace-photographs.md",
+      "title": "Crystal Palace Construction Photographs",
+      "tier": "1",
+      "type": "photographic",
+      "holder": "British Library",
+      "dateOfObject": "1851",
+      "verifyAt": "https://www.bl.uk/collection-items/crystal-palace-construction",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0868",
       "numId": 868,
