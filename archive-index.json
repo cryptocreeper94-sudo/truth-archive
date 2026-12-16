@@ -1,16 +1,67 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-15T23:02:19.541Z",
+  "generatedAt": "2026-12-16T23:02:34.257Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 275,
-    "documented": 57,
-    "sources": 762,
-    "citedSources": 502,
+    "claims": 278,
+    "documented": 59,
+    "sources": 768,
+    "citedSources": 508,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0343",
+      "numId": 343,
+      "filename": "C-0343-pentagon-entry-hole-analysis.md",
+      "title": "Pentagon Entry Hole Analysis vs Aircraft Fuselage",
+      "domain": "Structural Analysis",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-16",
+      "sources": [
+        "S-0879",
+        "S-0880"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0342",
+      "numId": 342,
+      "filename": "C-0342-wtc7-thermite-residue-analysis.md",
+      "title": "WTC 7 Thermite Residue Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0877",
+        "S-0878"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0341",
+      "numId": 341,
+      "filename": "C-0341-wtc-freefall-analysis.md",
+      "title": "WTC 1/2 Freefall Analysis",
+      "domain": "Structural Analysis",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-16",
+      "sources": [
+        "S-0875",
+        "S-0876"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0340",
       "numId": 340,
@@ -5027,6 +5078,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0880",
+      "numId": 880,
+      "filename": "S-0880-pentagon-entry-hole-analysis.md",
+      "title": "Pentagon Entry Hole Analysis Document",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2008",
+      "verifyAt": "https://www.nist.gov",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0879",
+      "numId": 879,
+      "filename": "S-0879-pentagon-report.md",
+      "title": "Pentagon Building Performance Report",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2008",
+      "verifyAt": "https://www.nist.gov",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0878",
+      "numId": 878,
+      "filename": "S-0878-nist-ncstar-report.md",
+      "title": "NIST NCSTAR Report",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2008",
+      "verifyAt": "https://www.nist.gov",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0877",
+      "numId": 877,
+      "filename": "S-0877-harrit-thermite-study.md",
+      "title": "Harrit Thermite Study",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Bentham Open",
+      "dateOfObject": "2009",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0876",
+      "numId": 876,
+      "filename": "S-0876-hulsey-study.md",
+      "title": "Hulsey Study on WTC7",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Alaska Fairbanks",
+      "dateOfObject": "2020",
+      "verifyAt": "https://www.uaf.edu",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0875",
+      "numId": 875,
+      "filename": "S-0875-fema-bpat-report.md",
+      "title": "FEMA BPAT Report",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Institute of Standards and Technology (NIST)",
+      "dateOfObject": "2002",
+      "verifyAt": "https://www.nist.gov",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0874",
       "numId": 874,
