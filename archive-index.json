@@ -1,16 +1,33 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-17T01:24:51.697Z",
+  "generatedAt": "2026-12-17T01:25:22.197Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 278,
+    "claims": 279,
     "documented": 59,
-    "sources": 768,
-    "citedSources": 508,
+    "sources": 770,
+    "citedSources": 510,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0345",
+      "numId": 345,
+      "filename": "C-0345-atmospheric-anomalies-historical-construction.md",
+      "title": "Atmospheric and environmental anomalies in historical construction documentation",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0883",
+        "S-0884"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0343",
       "numId": 343,
@@ -5078,6 +5095,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0884",
+      "numId": 884,
+      "filename": "S-0884-meteorological-records-1889.md",
+      "title": "Meteorological Records from Paris in 1889",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "National Meteorological Archives",
+      "dateOfObject": "1889",
+      "verifyAt": "http://www.meteorologicalarchives.gov/records/1889",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0883",
+      "numId": 883,
+      "filename": "S-0883-eiffel-tower-photo.md",
+      "title": "Photograph of Eiffel Tower with unusual cloud formations",
+      "tier": "1",
+      "type": "photograph",
+      "holder": "Library of Congress",
+      "dateOfObject": "1889",
+      "verifyAt": "https://www.loc.gov/item/2012645582/",
+      "imageUrl": "https://www.loc.gov/static/pp/ppmsca/54321.jpg",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0880",
       "numId": 880,
