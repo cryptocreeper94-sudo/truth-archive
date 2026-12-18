@@ -1,16 +1,36 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-17T01:25:22.197Z",
+  "generatedAt": "2026-12-18T07:26:22.618Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 279,
+    "claims": 280,
     "documented": 59,
-    "sources": 770,
-    "citedSources": 510,
+    "sources": 772,
+    "citedSources": 512,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0347",
+      "numId": 347,
+      "filename": "C-0347-atmospheric-anomalies-in-historical-construction-photos.md",
+      "title": "Atmospheric Anomalies in Historical Construction Documentation",
+      "domain": "Photo Forensics",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0887",
+        "S-0888"
+      ],
+      "related": [
+        "C-0103",
+        "C-0116"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0345",
       "numId": 345,
@@ -5095,6 +5115,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0888",
+      "numId": 888,
+      "filename": "S-0888-panama-canal-construction-photos.md",
+      "title": "Panama Canal Construction Photos",
+      "tier": "1",
+      "type": "newspaper",
+      "holder": "National Archives",
+      "dateOfObject": "1904",
+      "verifyAt": "https://catalog.archives.gov/id/295531",
+      "imageUrl": "https://catalog.archives.gov/id/295531",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0887",
+      "numId": 887,
+      "filename": "S-0887-eiffel-tower-construction-photos.md",
+      "title": "Eiffel Tower Construction Photos",
+      "tier": "1",
+      "type": "newspaper",
+      "holder": "Library of Congress",
+      "dateOfObject": "1887",
+      "verifyAt": "https://www.loc.gov/item/2007689565/",
+      "imageUrl": "https://www.loc.gov/item/2007689565/",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0884",
       "numId": 884,
