@@ -1,16 +1,76 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-18T07:26:22.618Z",
+  "generatedAt": "2026-12-18T19:26:34.305Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 280,
-    "documented": 59,
-    "sources": 772,
-    "citedSources": 512,
+    "claims": 283,
+    "documented": 61,
+    "sources": 778,
+    "citedSources": 518,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0350",
+      "numId": 350,
+      "filename": "C-0350-japheth-lineage-territories.md",
+      "title": "Japheth's Lineage and Historical Peoples",
+      "domain": "Biblical Lineage",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-18",
+      "sources": [
+        "S-0893",
+        "S-0894"
+      ],
+      "related": [
+        "C-0088",
+        "C-0310"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0349",
+      "numId": 349,
+      "filename": "C-0349-ham-lineage-territories.md",
+      "title": "Ham's Lineage and Territorial Associations",
+      "domain": "Biblical Lineage",
+      "confidence": "SPECULATIVE",
+      "verification": "blocked",
+      "verifiedOn": "",
+      "sources": [
+        "S-0891",
+        "S-0892"
+      ],
+      "related": [
+        "C-0087",
+        "C-0312"
+      ],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0348",
+      "numId": 348,
+      "filename": "C-0348-shem-lineage-territories.md",
+      "title": "Shem's Lineage and Associated Territories",
+      "domain": "Biblical Lineage",
+      "confidence": "DOCUMENTED",
+      "verification": "verified",
+      "verifiedOn": "2026-12-18",
+      "sources": [
+        "S-0889",
+        "S-0890"
+      ],
+      "related": [
+        "C-0086",
+        "C-0311"
+      ],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0347",
       "numId": 347,
@@ -5115,6 +5175,90 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0894",
+      "numId": 894,
+      "filename": "S-0894-josephus-antiquities-uchicago.md",
+      "title": "Josephus, Antiquities of the Jews",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "University of Chicago Library",
+      "dateOfObject": "~90",
+      "verifyAt": "https://www.lib.uchicago.edu/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0893",
+      "numId": 893,
+      "filename": "S-0893-hebrew-bible-vatican.md",
+      "title": "The Hebrew Bible",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Library",
+      "dateOfObject": "~400",
+      "verifyAt": "https://www.vaticanlibrary.va/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0892",
+      "numId": 892,
+      "filename": "S-0892-book-of-jubilees.md",
+      "title": "The Book of Jubilees",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Museum",
+      "dateOfObject": "~200",
+      "verifyAt": "https://www.britishmuseum.org/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0891",
+      "numId": 891,
+      "filename": "S-0891-hebrew-bible-loc.md",
+      "title": "The Hebrew Bible",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Library of Congress",
+      "dateOfObject": "~400",
+      "verifyAt": "https://www.loc.gov/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0890",
+      "numId": 890,
+      "filename": "S-0890-josephus-antiquities.md",
+      "title": "Josephus, Antiquities of the Jews",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "New York Public Library",
+      "dateOfObject": "~90",
+      "verifyAt": "https://www.nypl.org/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0889",
+      "numId": 889,
+      "filename": "S-0889-hebrew-bible.md",
+      "title": "The Hebrew Bible",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "British Library",
+      "dateOfObject": "~400",
+      "verifyAt": "https://www.bl.uk/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0888",
       "numId": 888,
