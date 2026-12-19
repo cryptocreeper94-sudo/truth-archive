@@ -1,16 +1,64 @@
 {
   "schema": "truth-archive-index-v1",
-  "generatedAt": "2026-12-18T19:26:34.305Z",
+  "generatedAt": "2026-12-19T07:26:11.657Z",
   "generatorVersion": "0.5.0",
   "counts": {
-    "claims": 283,
+    "claims": 286,
     "documented": 61,
-    "sources": 778,
-    "citedSources": 518,
+    "sources": 781,
+    "citedSources": 521,
     "digs": 15,
     "links": 0
   },
   "claims": [
+    {
+      "id": "C-0353",
+      "numId": 353,
+      "filename": "C-0353-phantom-time-hypothesis.md",
+      "title": "Phantom Time Hypothesis by Heribert Illig",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0897"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0352",
+      "numId": 352,
+      "filename": "C-0352-british-calendar-act-1750.md",
+      "title": "British Calendar Act of 1750",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "failed",
+      "verifiedOn": "",
+      "sources": [
+        "S-0896"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
+    {
+      "id": "C-0351",
+      "numId": 351,
+      "filename": "C-0351-inter-gravissimas-1582.md",
+      "title": "Inter Gravissimas and the Gregorian Calendar Adoption",
+      "domain": "Calendar Systems",
+      "confidence": "SPECULATIVE",
+      "verification": "unverifiable",
+      "verifiedOn": "",
+      "sources": [
+        "S-0895"
+      ],
+      "related": [],
+      "dig": "",
+      "status": "active"
+    },
     {
       "id": "C-0350",
       "numId": 350,
@@ -5175,6 +5223,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "S-0897",
+      "numId": 897,
+      "filename": "S-0897-phantom-time-hypothesis.md",
+      "title": "Phantom Time Hypothesis",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Various academic libraries",
+      "dateOfObject": "1991",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0896",
+      "numId": 896,
+      "filename": "S-0896-british-calendar-act-1750.md",
+      "title": "British Calendar Act 1750",
+      "tier": "1",
+      "type": "government-record",
+      "holder": "The National Archives, UK",
+      "dateOfObject": "1750",
+      "verifyAt": "https://www.nationalarchives.gov.uk/education/resources/the-british-calendar-act-1750/",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
+    {
+      "id": "S-0895",
+      "numId": 895,
+      "filename": "S-0895-inter-gravissimas-papal-bull.md",
+      "title": "Inter Gravissimas",
+      "tier": "1",
+      "type": "manuscript",
+      "holder": "Vatican Secret Archives",
+      "dateOfObject": "1582",
+      "verifyAt": "",
+      "imageUrl": "",
+      "externalRefs": [],
+      "cited": true
+    },
     {
       "id": "S-0894",
       "numId": 894,
